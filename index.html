@@ -1,0 +1,1579 @@
+
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<title>Cuestión 1a - Descartes</title>
+<style>
+body{
+font-family:Arial;
+background:#f4f7fb;
+margin:0;
+color:#1d2d44;
+line-height:1.5;
+}
+header{
+background:#17365d;
+color:white;
+padding:25px;
+text-align:center;
+}
+.container{
+width:94%;
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+.card{
+background:white;
+padding:22px;
+border-radius:18px;
+margin:20px 0;
+box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+h2{
+color:#17365d;
+border-bottom:2px solid #dbe5f1;
+padding-bottom:8px;
+}
+.model{
+background:#fff8dc;
+border-left:5px solid #9b7b00;
+padding:14px;
+border-radius:8px;
+}
+.good{
+background:#e8f6ec;
+border-left:5px solid green;
+padding:12px;
+border-radius:8px;
+margin-top:10px;
+}
+.bad{
+background:#ffe5e5;
+border-left:5px solid red;
+padding:12px;
+border-radius:8px;
+margin-top:10px;
+}
+.warn{
+background:#fff4cc;
+border-left:5px solid orange;
+padding:12px;
+border-radius:8px;
+margin-top:10px;
+}
+.quiz{
+background:#eef5ff;
+padding:12px;
+border-radius:10px;
+margin-top:12px;
+}
+textarea,input{
+width:100%;
+padding:10px;
+border-radius:8px;
+border:1px solid #aaa;
+margin-top:8px;
+}
+textarea{
+min-height:130px;
+}
+button{
+background:#17365d;
+color:white;
+border:none;
+padding:9px 12px;
+border-radius:8px;
+margin-top:8px;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>DESCARTES — CUESTIÓN 1a</h1>
+<p>Practicar párrafo a párrafo</p>
+</header>
+
+<div class='container'>
+
+<div class='card'>
+
+<h2>PÁRRAFO 1 — Autor y obra</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+El fragmento que vamos a comentar pertenece a la obra Meditaciones Metafísicas de René Descartes. Descartes fue un filósofo francés del siglo XVII y el principal representante del racionalismo moderno.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy1'></textarea>
+
+<button onclick="corregir('copy1','r1',['Meditaciones Metafísicas', 'René Descartes', 'siglo XVII', 'racionalismo moderno'])">Corregir</button>
+
+<div id='r1'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_1' onclick="ok(this,'Correcto.')"> Meditaciones Metafísicas</label><br>
+
+<label><input type='radio' name='q1_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_2' onclick="ok(this,'Correcto.')"> René Descartes</label><br>
+
+<label><input type='radio' name='q1_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_3' onclick="ok(this,'Correcto.')"> siglo XVII</label><br>
+
+<label><input type='radio' name='q1_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_4' onclick="ok(this,'Correcto.')"> racionalismo moderno</label><br>
+
+<label><input type='radio' name='q1_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_5' onclick="ok(this,'Correcto.')"> Meditaciones Metafísicas</label><br>
+
+<label><input type='radio' name='q1_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_6' onclick="ok(this,'Correcto.')"> René Descartes</label><br>
+
+<label><input type='radio' name='q1_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_7' onclick="ok(this,'Correcto.')"> siglo XVII</label><br>
+
+<label><input type='radio' name='q1_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_8' onclick="ok(this,'Correcto.')"> racionalismo moderno</label><br>
+
+<label><input type='radio' name='q1_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_9' onclick="ok(this,'Correcto.')"> Meditaciones Metafísicas</label><br>
+
+<label><input type='radio' name='q1_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q1_10' onclick="ok(this,'Correcto.')"> René Descartes</label><br>
+
+<label><input type='radio' name='q1_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q1_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>Meditaciones Metafísicas → ______</label>
+
+<input id='esq1_0'>
+
+<button onclick="check('esq1_0','René Descartes','res1_0')">Comprobar</button>
+
+<div id='res1_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>René Descartes → ______</label>
+
+<input id='esq1_1'>
+
+<button onclick="check('esq1_1','siglo XVII','res1_1')">Comprobar</button>
+
+<div id='res1_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>siglo XVII → ______</label>
+
+<input id='esq1_2'>
+
+<button onclick="check('esq1_2','racionalismo moderno','res1_2')">Comprobar</button>
+
+<div id='res1_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>racionalismo moderno → ______</label>
+
+<input id='esq1_3'>
+
+<button onclick="check('esq1_3','Meditaciones Metafísicas','res1_3')">Comprobar</button>
+
+<div id='res1_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>Meditaciones Metafísicas → ______</label>
+
+<input id='esq1_4'>
+
+<button onclick="check('esq1_4','René Descartes','res1_4')">Comprobar</button>
+
+<div id='res1_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red1' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red1','rr1',['Meditaciones Metafísicas', 'René Descartes', 'siglo XVII', 'racionalismo moderno'])">Corregir</button>
+
+<button onclick="document.getElementById('red1').value=''">Volver a escribir</button>
+
+<div id='rr1'></div>
+
+</div>
+
+<div class='card'>
+
+<h2>PÁRRAFO 2 — Tema del texto</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+En este texto, el autor reflexiona sobre el sueño y la vigilia. Descartes duda de los sentidos porque estos pueden engañarnos.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy2'></textarea>
+
+<button onclick="corregir('copy2','r2',['sueño', 'vigilia', 'sentidos', 'engañarnos'])">Corregir</button>
+
+<div id='r2'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_1' onclick="ok(this,'Correcto.')"> sueño</label><br>
+
+<label><input type='radio' name='q2_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_2' onclick="ok(this,'Correcto.')"> vigilia</label><br>
+
+<label><input type='radio' name='q2_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_3' onclick="ok(this,'Correcto.')"> sentidos</label><br>
+
+<label><input type='radio' name='q2_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_4' onclick="ok(this,'Correcto.')"> engañarnos</label><br>
+
+<label><input type='radio' name='q2_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_5' onclick="ok(this,'Correcto.')"> sueño</label><br>
+
+<label><input type='radio' name='q2_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_6' onclick="ok(this,'Correcto.')"> vigilia</label><br>
+
+<label><input type='radio' name='q2_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_7' onclick="ok(this,'Correcto.')"> sentidos</label><br>
+
+<label><input type='radio' name='q2_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_8' onclick="ok(this,'Correcto.')"> engañarnos</label><br>
+
+<label><input type='radio' name='q2_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_9' onclick="ok(this,'Correcto.')"> sueño</label><br>
+
+<label><input type='radio' name='q2_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q2_10' onclick="ok(this,'Correcto.')"> vigilia</label><br>
+
+<label><input type='radio' name='q2_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q2_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>sueño → ______</label>
+
+<input id='esq2_0'>
+
+<button onclick="check('esq2_0','vigilia','res2_0')">Comprobar</button>
+
+<div id='res2_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>vigilia → ______</label>
+
+<input id='esq2_1'>
+
+<button onclick="check('esq2_1','sentidos','res2_1')">Comprobar</button>
+
+<div id='res2_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>sentidos → ______</label>
+
+<input id='esq2_2'>
+
+<button onclick="check('esq2_2','engañarnos','res2_2')">Comprobar</button>
+
+<div id='res2_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>engañarnos → ______</label>
+
+<input id='esq2_3'>
+
+<button onclick="check('esq2_3','sueño','res2_3')">Comprobar</button>
+
+<div id='res2_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>sueño → ______</label>
+
+<input id='esq2_4'>
+
+<button onclick="check('esq2_4','vigilia','res2_4')">Comprobar</button>
+
+<div id='res2_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red2' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red2','rr2',['sueño', 'vigilia', 'sentidos', 'engañarnos'])">Corregir</button>
+
+<button onclick="document.getElementById('red2').value=''">Volver a escribir</button>
+
+<div id='rr2'></div>
+
+</div>
+
+<div class='card'>
+
+<h2>PÁRRAFO 3 — Problema filosófico</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+El problema filosófico fundamental del texto es el problema del conocimiento y de la certeza. Descartes se pregunta cómo podemos saber si algo es verdadero o una ilusión.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy3'></textarea>
+
+<button onclick="corregir('copy3','r3',['problema filosófico', 'conocimiento', 'certeza', 'verdadero', 'ilusión'])">Corregir</button>
+
+<div id='r3'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_1' onclick="ok(this,'Correcto.')"> problema filosófico</label><br>
+
+<label><input type='radio' name='q3_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_2' onclick="ok(this,'Correcto.')"> conocimiento</label><br>
+
+<label><input type='radio' name='q3_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_3' onclick="ok(this,'Correcto.')"> certeza</label><br>
+
+<label><input type='radio' name='q3_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_4' onclick="ok(this,'Correcto.')"> verdadero</label><br>
+
+<label><input type='radio' name='q3_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_5' onclick="ok(this,'Correcto.')"> ilusión</label><br>
+
+<label><input type='radio' name='q3_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_6' onclick="ok(this,'Correcto.')"> problema filosófico</label><br>
+
+<label><input type='radio' name='q3_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_7' onclick="ok(this,'Correcto.')"> conocimiento</label><br>
+
+<label><input type='radio' name='q3_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_8' onclick="ok(this,'Correcto.')"> certeza</label><br>
+
+<label><input type='radio' name='q3_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_9' onclick="ok(this,'Correcto.')"> verdadero</label><br>
+
+<label><input type='radio' name='q3_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q3_10' onclick="ok(this,'Correcto.')"> ilusión</label><br>
+
+<label><input type='radio' name='q3_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q3_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>problema filosófico → ______</label>
+
+<input id='esq3_0'>
+
+<button onclick="check('esq3_0','conocimiento','res3_0')">Comprobar</button>
+
+<div id='res3_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>conocimiento → ______</label>
+
+<input id='esq3_1'>
+
+<button onclick="check('esq3_1','certeza','res3_1')">Comprobar</button>
+
+<div id='res3_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>certeza → ______</label>
+
+<input id='esq3_2'>
+
+<button onclick="check('esq3_2','verdadero','res3_2')">Comprobar</button>
+
+<div id='res3_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>verdadero → ______</label>
+
+<input id='esq3_3'>
+
+<button onclick="check('esq3_3','ilusión','res3_3')">Comprobar</button>
+
+<div id='res3_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>ilusión → ______</label>
+
+<input id='esq3_4'>
+
+<button onclick="check('esq3_4','problema filosófico','res3_4')">Comprobar</button>
+
+<div id='res3_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red3' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red3','rr3',['problema filosófico', 'conocimiento', 'certeza', 'verdadero', 'ilusión'])">Corregir</button>
+
+<button onclick="document.getElementById('red3').value=''">Volver a escribir</button>
+
+<div id='rr3'></div>
+
+</div>
+
+<div class='card'>
+
+<h2>PÁRRAFO 4 — Sueños</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+En primer lugar, Descartes afirma que los sueños parecen reales. Mientras soñamos, creemos vivir situaciones verdaderas. El autor explica que, mientras dormimos, no somos conscientes de estar soñando. Con esta idea, Descartes pretende demostrar que los sentidos pueden engañarnos.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy4'></textarea>
+
+<button onclick="corregir('copy4','r4',['En primer lugar', 'sueños', 'reales', 'mientras soñamos', 'sentidos', 'engañarnos'])">Corregir</button>
+
+<div id='r4'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_1' onclick="ok(this,'Correcto.')"> En primer lugar</label><br>
+
+<label><input type='radio' name='q4_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_2' onclick="ok(this,'Correcto.')"> sueños</label><br>
+
+<label><input type='radio' name='q4_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_3' onclick="ok(this,'Correcto.')"> reales</label><br>
+
+<label><input type='radio' name='q4_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_4' onclick="ok(this,'Correcto.')"> mientras soñamos</label><br>
+
+<label><input type='radio' name='q4_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_5' onclick="ok(this,'Correcto.')"> sentidos</label><br>
+
+<label><input type='radio' name='q4_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_6' onclick="ok(this,'Correcto.')"> engañarnos</label><br>
+
+<label><input type='radio' name='q4_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_7' onclick="ok(this,'Correcto.')"> En primer lugar</label><br>
+
+<label><input type='radio' name='q4_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_8' onclick="ok(this,'Correcto.')"> sueños</label><br>
+
+<label><input type='radio' name='q4_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_9' onclick="ok(this,'Correcto.')"> reales</label><br>
+
+<label><input type='radio' name='q4_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q4_10' onclick="ok(this,'Correcto.')"> mientras soñamos</label><br>
+
+<label><input type='radio' name='q4_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q4_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>En primer lugar → ______</label>
+
+<input id='esq4_0'>
+
+<button onclick="check('esq4_0','sueños','res4_0')">Comprobar</button>
+
+<div id='res4_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>sueños → ______</label>
+
+<input id='esq4_1'>
+
+<button onclick="check('esq4_1','reales','res4_1')">Comprobar</button>
+
+<div id='res4_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>reales → ______</label>
+
+<input id='esq4_2'>
+
+<button onclick="check('esq4_2','mientras soñamos','res4_2')">Comprobar</button>
+
+<div id='res4_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>mientras soñamos → ______</label>
+
+<input id='esq4_3'>
+
+<button onclick="check('esq4_3','sentidos','res4_3')">Comprobar</button>
+
+<div id='res4_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>sentidos → ______</label>
+
+<input id='esq4_4'>
+
+<button onclick="check('esq4_4','engañarnos','res4_4')">Comprobar</button>
+
+<div id='res4_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red4' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red4','rr4',['En primer lugar', 'sueños', 'reales', 'mientras soñamos', 'sentidos', 'engañarnos'])">Corregir</button>
+
+<button onclick="document.getElementById('red4').value=''">Volver a escribir</button>
+
+<div id='rr4'></div>
+
+</div>
+
+<div class='card'>
+
+<h2>PÁRRAFO 5 — Duda metódica</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+Además, el autor sostiene que no existen señales totalmente seguras para diferenciar el sueño de la vigilia. En algunas ocasiones, Descartes cree estar despierto cuando realmente está soñando. De esta manera, el filósofo introduce la duda metódica. La duda metódica consiste en dudar de todo aquello que no sea completamente evidente.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy5'></textarea>
+
+<button onclick="corregir('copy5','r5',['Además', 'señales totalmente seguras', 'sueño', 'vigilia', 'duda metódica', 'completamente evidente'])">Corregir</button>
+
+<div id='r5'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_1' onclick="ok(this,'Correcto.')"> Además</label><br>
+
+<label><input type='radio' name='q5_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_2' onclick="ok(this,'Correcto.')"> señales totalmente seguras</label><br>
+
+<label><input type='radio' name='q5_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_3' onclick="ok(this,'Correcto.')"> sueño</label><br>
+
+<label><input type='radio' name='q5_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_4' onclick="ok(this,'Correcto.')"> vigilia</label><br>
+
+<label><input type='radio' name='q5_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_5' onclick="ok(this,'Correcto.')"> duda metódica</label><br>
+
+<label><input type='radio' name='q5_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_6' onclick="ok(this,'Correcto.')"> completamente evidente</label><br>
+
+<label><input type='radio' name='q5_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_7' onclick="ok(this,'Correcto.')"> Además</label><br>
+
+<label><input type='radio' name='q5_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_8' onclick="ok(this,'Correcto.')"> señales totalmente seguras</label><br>
+
+<label><input type='radio' name='q5_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_9' onclick="ok(this,'Correcto.')"> sueño</label><br>
+
+<label><input type='radio' name='q5_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q5_10' onclick="ok(this,'Correcto.')"> vigilia</label><br>
+
+<label><input type='radio' name='q5_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q5_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>Además → ______</label>
+
+<input id='esq5_0'>
+
+<button onclick="check('esq5_0','señales totalmente seguras','res5_0')">Comprobar</button>
+
+<div id='res5_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>señales totalmente seguras → ______</label>
+
+<input id='esq5_1'>
+
+<button onclick="check('esq5_1','sueño','res5_1')">Comprobar</button>
+
+<div id='res5_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>sueño → ______</label>
+
+<input id='esq5_2'>
+
+<button onclick="check('esq5_2','vigilia','res5_2')">Comprobar</button>
+
+<div id='res5_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>vigilia → ______</label>
+
+<input id='esq5_3'>
+
+<button onclick="check('esq5_3','duda metódica','res5_3')">Comprobar</button>
+
+<div id='res5_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>duda metódica → ______</label>
+
+<input id='esq5_4'>
+
+<button onclick="check('esq5_4','completamente evidente','res5_4')">Comprobar</button>
+
+<div id='res5_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red5' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red5','rr5',['Además', 'señales totalmente seguras', 'sueño', 'vigilia', 'duda metódica', 'completamente evidente'])">Corregir</button>
+
+<button onclick="document.getElementById('red5').value=''">Volver a escribir</button>
+
+<div id='rr5'></div>
+
+</div>
+
+<div class='card'>
+
+<h2>PÁRRAFO 6 — Razón y certeza</h2>
+
+<h3>1. MODELO</h3>
+
+<div class='model'>
+Por otro lado, el texto muestra el estado de incertidumbre al que llega el filósofo tras cuestionar la realidad sensible. Descartes radicaliza su duda para buscar una verdad absolutamente indudable. Finalmente, el autor intenta construir un conocimiento firme y seguro basado en la razón. Descartes no confía totalmente en los sentidos porque estos pueden conducir al error.
+</div>
+
+<div class='warn'>
+Primero Adrián debe leer, copiar y repetir el párrafo.
+</div>
+
+<h3>2. COPIA EL PÁRRAFO</h3>
+
+<textarea id='copy6'></textarea>
+
+<button onclick="corregir('copy6','r6',['Por otro lado', 'incertidumbre', 'verdad absolutamente indudable', 'Finalmente', 'razón', 'error'])">Corregir</button>
+
+<div id='r6'></div>
+
+<h3>3. TEST (10 preguntas)</h3>
+
+<div class='quiz'>
+
+<p><b>1. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_1' onclick="ok(this,'Correcto.')"> Por otro lado</label><br>
+
+<label><input type='radio' name='q6_1'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_1'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>2. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_2' onclick="ok(this,'Correcto.')"> incertidumbre</label><br>
+
+<label><input type='radio' name='q6_2'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_2'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>3. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_3' onclick="ok(this,'Correcto.')"> verdad absolutamente indudable</label><br>
+
+<label><input type='radio' name='q6_3'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_3'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>4. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_4' onclick="ok(this,'Correcto.')"> Finalmente</label><br>
+
+<label><input type='radio' name='q6_4'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_4'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>5. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_5' onclick="ok(this,'Correcto.')"> razón</label><br>
+
+<label><input type='radio' name='q6_5'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_5'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>6. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_6' onclick="ok(this,'Correcto.')"> error</label><br>
+
+<label><input type='radio' name='q6_6'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_6'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>7. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_7' onclick="ok(this,'Correcto.')"> Por otro lado</label><br>
+
+<label><input type='radio' name='q6_7'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_7'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>8. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_8' onclick="ok(this,'Correcto.')"> incertidumbre</label><br>
+
+<label><input type='radio' name='q6_8'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_8'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>9. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_9' onclick="ok(this,'Correcto.')"> verdad absolutamente indudable</label><br>
+
+<label><input type='radio' name='q6_9'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_9'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+
+<div class='quiz'>
+
+<p><b>10. ¿Qué expresión aparece en el párrafo?</b></p>
+
+<label><input type='radio' name='q6_10' onclick="ok(this,'Correcto.')"> Finalmente</label><br>
+
+<label><input type='radio' name='q6_10'> expresión inventada</label><br>
+
+<label><input type='radio' name='q6_10'> frase distinta</label>
+
+<div class='res'></div>
+
+</div>
+<h3>4. COMPLETA ESQUEMA (5 ejercicios)</h3>
+<div class='quiz'>
+
+<label>Por otro lado → ______</label>
+
+<input id='esq6_0'>
+
+<button onclick="check('esq6_0','incertidumbre','res6_0')">Comprobar</button>
+
+<div id='res6_0'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>incertidumbre → ______</label>
+
+<input id='esq6_1'>
+
+<button onclick="check('esq6_1','verdad absolutamente indudable','res6_1')">Comprobar</button>
+
+<div id='res6_1'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>verdad absolutamente indudable → ______</label>
+
+<input id='esq6_2'>
+
+<button onclick="check('esq6_2','Finalmente','res6_2')">Comprobar</button>
+
+<div id='res6_2'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>Finalmente → ______</label>
+
+<input id='esq6_3'>
+
+<button onclick="check('esq6_3','razón','res6_3')">Comprobar</button>
+
+<div id='res6_3'></div>
+
+</div>
+
+<div class='quiz'>
+
+<label>razón → ______</label>
+
+<input id='esq6_4'>
+
+<button onclick="check('esq6_4','error','res6_4')">Comprobar</button>
+
+<div id='res6_4'></div>
+
+</div>
+
+<h3>5. REDACTA SIN MIRAR</h3>
+
+<textarea id='red6' placeholder='Ahora redacta el párrafo sin mirar el modelo...'></textarea>
+
+<button onclick="corregir('red6','rr6',['Por otro lado', 'incertidumbre', 'verdad absolutamente indudable', 'Finalmente', 'razón', 'error'])">Corregir</button>
+
+<button onclick="document.getElementById('red6').value=''">Volver a escribir</button>
+
+<div id='rr6'></div>
+
+</div>
+
+</div>
+
+<script>
+
+function normalize(s){
+return s.toLowerCase()
+.normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+}
+
+function corregir(txt,out,keys){
+
+let text = normalize(document.getElementById(txt).value);
+
+let missing = [];
+
+keys.forEach(k=>{
+if(!text.includes(normalize(k))){
+missing.push(k);
+}
+});
+
+if(text.length < 30){
+document.getElementById(out).innerHTML =
+'<div class="bad">Muy corto. Vuelve a escribir el párrafo.</div>';
+return;
+}
+
+if(missing.length===0){
+document.getElementById(out).innerHTML =
+'<div class="good">Muy bien. El párrafo contiene las ideas clave.</div>';
+}else{
+document.getElementById(out).innerHTML =
+'<div class="bad">Te falta: '+missing.join(", ")+'</div>';
+}
+
+}
+
+function check(id,ans,out){
+
+let val = normalize(document.getElementById(id).value);
+
+if(val.includes(normalize(ans))){
+document.getElementById(out).innerHTML =
+'<div class="good">Correcto.</div>';
+}else{
+document.getElementById(out).innerHTML =
+'<div class="bad">Respuesta correcta: '+ans+'</div>';
+}
+
+}
+
+function ok(el,msg){
+
+el.closest('.quiz').querySelector('.res').innerHTML =
+'<div class="good">'+msg+'</div>';
+
+}
+
+</script>
+
+</body>
+</html>
